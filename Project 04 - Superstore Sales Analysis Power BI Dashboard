@@ -1,0 +1,7 @@
+Added an interactive Power BI dashboard for Superstore Sales Analysis.
+
+- Added the Sample Superstore dataset.
+- Created 4 dashboard pages: Executive Overview, Regional Performance, Product Analysis, and Customer Analysis.
+- Developed DAX measures and calculated columns.
+- Added sales, profit, customer, product, and regional performance visualizations.
+- Included dashboard screenshots and project documentation in README.md.
