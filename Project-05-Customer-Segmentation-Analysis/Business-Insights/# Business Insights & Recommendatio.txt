@@ -1,0 +1,150 @@
+# Business Insights & Recommendations
+## Project 05 – Customer Segmentation Analysis
+
+## 1. Executive Summary
+
+This project analyses customer purchasing behaviour using the Online Retail dataset. Python was used for data cleaning, exploratory data analysis and RFM-based customer segmentation. SQL Server was used to analyse customer revenue, purchasing frequency, monthly sales trends and customer retention.
+
+The objective was to identify high-value customers, understand customer behaviour and develop actionable business recommendations.
+
+## 2. Key Business Findings
+
+### Finding 1: Champions Generate the Highest Revenue
+
+Champions contribute 64.56% of total revenue, making them the most valuable customer segment.
+
+| Customer Segment | Customers | Revenue (£) | Revenue Share |
+|---|---:|---:|---:|
+| Champions | 942 | 5,737,952.11 | 64.56% |
+| Loyal Customers | 708 | 1,352,156.57 | 15.21% |
+| Potential Loyalists | 891 | 748,544.91 | 8.42% |
+| Lost Customers | 1,074 | 523,803.28 | 5.89% |
+| At Risk | 413 | 382,512.56 | 4.30% |
+| New Customers | 310 | 142,239.44 | 1.60% |
+
+**Business Interpretation:**
+
+The business depends heavily on Champions for revenue generation. Although Lost Customers represent the largest segment by customer count, their revenue contribution is relatively low.
+
+### Finding 2: High-Value Customers
+
+The top three customers by revenue are:
+
+| Customer ID | Total Orders | Revenue (£) |
+|---|---:|---:|
+| 14646 | 73 | 280,206.02 |
+| 18102 | 60 | 259,657.30 |
+| 17450 | 46 | 194,390.79 |
+
+**Business Interpretation:**
+
+Customer 14646 is the highest-revenue customer, generating over £280,000 through 73 orders.
+
+A small group of high-value customers contributes substantial revenue and deserves focused retention strategies.
+
+### Finding 3: Customer Retention
+
+| Metric | Result |
+|---|---:|
+| Total Customers | 4,338 |
+| Repeat Customers | 2,845 |
+| One-Time Customers | 1,493 |
+| Repeat Customer Percentage | 65.58% |
+
+**Business Interpretation:**
+
+Approximately 65.58% of customers made more than one purchase. This indicates a substantial repeat-purchasing customer base.
+
+However, 1,493 customers purchased only once and represent an opportunity for customer retention campaigns.
+
+### Finding 4: Monthly Revenue Performance
+
+| Month | Revenue (£) | Growth |
+|---|---:|---:|
+| December 2010 | 570,422.73 | — |
+| January 2011 | 568,101.31 | -0.41% |
+| February 2011 | 446,084.92 | -21.48% |
+| March 2011 | 594,081.76 | +33.18% |
+| April 2011 | 468,374.33 | -21.16% |
+| May 2011 | 677,355.15 | +44.62% |
+| June 2011 | 660,046.05 | -2.56% |
+| July 2011 | 598,962.90 | -9.25% |
+| August 2011 | 644,051.04 | +7.53% |
+| September 2011 | 950,690.20 | +47.61% |
+| October 2011 | 1,053,642.45 | +8.94% |
+| November 2011 | 1,156,205.61 | +11.64% |
+| December 2011 | 517,190.43 | -55.27% |
+
+**Business Interpretation:**
+
+November 2011 recorded the highest monthly revenue of £1,156,205.61.
+
+Revenue increased consistently from August through November, followed by a significant decline in December.
+
+The December result should be interpreted cautiously after checking whether the dataset covers the full month.
+
+## 3. Business Recommendations
+
+### 1. Retain Champions
+- Introduce exclusive loyalty programmes.
+- Offer personalised promotions.
+- Provide early access to new products.
+- Maintain strong relationships with high-value customers.
+
+### 2. Re-engage At Risk Customers
+- Send personalised reactivation campaigns.
+- Offer targeted discounts.
+- Recommend products based on previous purchases.
+- Encourage customers to return before they become inactive.
+
+### 3. Recover Lost Customers
+- Launch customer win-back campaigns.
+- Analyse previous purchasing preferences.
+- Test incentives to encourage repeat purchases.
+
+### 4. Convert Potential Loyalists
+- Introduce repeat-purchase incentives.
+- Recommend relevant complementary products.
+- Encourage higher purchase frequency through personalised offers.
+
+### 5. Improve Customer Retention
+- Create follow-up campaigns after the first purchase.
+- Introduce customer loyalty rewards.
+- Use personalised product recommendations.
+- Monitor repeat-purchase behaviour.
+
+### 6. Improve Seasonal Sales Planning
+- Analyse historical monthly revenue.
+- Prepare inventory before high-revenue periods.
+- Schedule promotional campaigns around observed sales trends.
+- Investigate monthly revenue fluctuations.
+
+## 4. Overall Conclusion
+
+The analysis demonstrates that customer segmentation can help businesses understand purchasing behaviour and identify revenue opportunities.
+
+The key findings show that Champions contribute the majority of revenue, repeat customers represent 65.58% of the customer base, and monthly revenue varies significantly throughout the analysis period.
+
+By combining Python-based RFM analysis with SQL-based business analysis, this project demonstrates how transactional data can be converted into meaningful business insights and actionable recommendations.
+
+## 5. Skills Demonstrated
+
+- Python Data Analysis
+- Data Cleaning and Preparation
+- Exploratory Data Analysis
+- RFM Customer Segmentation
+- SQL Server
+- SQL Joins and Subqueries
+- Common Table Expressions (CTEs)
+- Window Functions
+- Customer Retention Analysis
+- Business Intelligence
+- Data-Driven Decision Making
+
+---
+
+**Project:** Customer Segmentation Analysis
+
+**Author:** Manav Thukral
+
+**GitHub:** [thukralmanav5-star](https://github.com/thukralmanav5-star)
