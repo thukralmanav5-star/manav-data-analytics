@@ -1,1 +1,99 @@
+# Business Insights – Financial Performance Analysis
 
+## 1. Overall Financial Performance
+
+The business generated approximately **118.73M in total sales** and **16.89M in total profit**, achieving an overall profit margin of **14.23%**.
+
+**Insight:** The business is profitable overall, but performance varies considerably across products and customer segments.
+
+## 2. Product Profitability
+
+| Product | Total Profit |
+|---|---:|
+| Paseo | 4.80M |
+| VTT | 3.03M |
+| Amarilla | 2.81M |
+| Velo | 2.31M |
+| Montana | 2.11M |
+| Carretera | 1.83M |
+
+**Key findings:**
+- Paseo is the leading product in terms of profit.
+- VTT and Amarilla are the next strongest contributors.
+- Carretera has the lowest profit among the six products.
+
+**Business recommendation:** Investigate the factors behind Paseo's strong profitability and evaluate whether Carretera needs pricing, cost, or sales strategy improvements.
+
+## 3. Country Profitability
+
+| Country | Total Profit |
+|---|---:|
+| France | 3.78M |
+| Germany | 3.68M |
+| Canada | 3.53M |
+| USA | 3.00M |
+| Mexico | 2.91M |
+
+**Key findings:**
+- France generated the highest profit.
+- Germany and Canada also delivered strong profitability.
+- Mexico recorded the lowest profit among the five countries.
+
+**Business recommendation:** Study the sales mix, pricing, and customer demand in high-performing markets. Investigate opportunities to improve profitability in Mexico.
+
+## 4. Customer Segment Profitability
+
+| Segment | Total Profit |
+|---|---:|
+| Government | 11.39M |
+| Small Business | 4.14M |
+| Channel Partners | 1.32M |
+| Midmarket | 0.66M |
+| Enterprise | -0.61M |
+
+**Key findings:**
+- Government is the largest profit contributor.
+- Small Business is the second-highest contributor.
+- Enterprise recorded a negative profit of approximately 0.61M.
+- Midmarket generated positive but comparatively low profit.
+
+**Business recommendation:** Prioritize understanding the Government segment's successful business model. Investigate Enterprise pricing, discounting, and operating costs to identify the reasons behind its loss.
+
+## 5. Discount Analysis
+
+The dashboard compares average discount rates across countries and discount amounts across customer segments.
+
+**Business recommendation:**
+- Evaluate whether higher discounts are translating into stronger sales.
+- Compare discounting practices with profit margins.
+- Review discount strategies for segments with weak or negative profitability.
+
+Discount effectiveness should be evaluated alongside revenue and profit rather than sales volume alone.
+
+## 6. Monthly Financial Trends
+
+The dashboard includes monthly sales and profit trends across the available reporting period.
+
+**Business recommendation:** Use monthly patterns to identify periods of stronger and weaker performance, investigate seasonal variations, and improve sales planning.
+
+## 7. Final Business Recommendations
+
+1. **Strengthen profitable products:** Study Paseo's performance and identify opportunities to replicate its success.
+2. **Improve underperforming products:** Investigate Carretera's comparatively low profit.
+3. **Focus on strong markets:** Learn from France, Germany, and Canada's performance.
+4. **Review Enterprise profitability:** Investigate the causes of negative profit.
+5. **Optimize discount strategies:** Balance revenue growth with sustainable profitability.
+6. **Monitor monthly performance:** Use sales and profit trends to support forecasting and planning.
+
+## Conclusion
+
+The analysis highlights meaningful differences in profitability across products, countries, and customer segments.
+
+Although the overall business is profitable, the negative Enterprise segment result and variations in product performance indicate opportunities for improvement.
+
+Power BI dashboards and DAX measures make these patterns easier to monitor and communicate, supporting more informed business decisions.
+
+---
+**Project:** Financial Performance Analysis  
+**Analysis Tool:** Microsoft Power BI  
+**Techniques:** KPI Analysis, Profitability Analysis, Segmentation, Trend Analysis, Data Visualization
