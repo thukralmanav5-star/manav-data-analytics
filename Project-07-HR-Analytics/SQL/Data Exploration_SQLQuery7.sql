@@ -1,0 +1,5 @@
+--07_Job_Roles
+
+SELECT DISTINCT JobRole
+FROM HrData
+ORDER BY JobRole DESC
