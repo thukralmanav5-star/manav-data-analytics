@@ -1,1 +1,161 @@
+BUSINESS INSIGHTS AND RECOMMENDATIONS
 
+Project 07 — HR Analytics and Employee Attrition Analysis
+
+1. Executive Summary
+
+This analysis examines employee workforce data to understand employee attrition, workforce demographics, salary patterns, overtime, job satisfaction, and work-life balance.
+
+The dataset contains 1,470 employee records. The analysis combines SQL, Python, Excel, and Power BI to identify patterns that can help HR teams make informed workforce decisions.
+
+The overall attrition rate is 16.12%, meaning that employee retention deserves attention as part of workforce planning.
+
+2. Workforce Overview
+
+Total Employees: 1,470
+
+Active Employees: 1,233
+
+Employees Who Left: 237
+
+Overall Attrition Rate: 16.12%
+
+Average Employee Age: 36.92 years
+
+Average Years at Company: 7.01 years
+
+Average Total Working Experience: 11.28 years
+
+Business Interpretation:
+
+The organization has a workforce of 1,470 employees, with 237 employees recorded as having left.
+
+The average employee tenure of approximately seven years provides useful context for understanding workforce stability.
+
+HR teams can use these indicators as baseline metrics to monitor workforce changes over time.
+
+3. Overtime and Employee Attrition
+
+Overtime Employees: 416
+
+Overtime Employee Attrition Rate: 30.53%
+
+Business Interpretation:
+
+The attrition rate among employees working overtime is 30.53%.
+
+This makes overtime an important factor to investigate when evaluating employee retention.
+
+Frequent overtime may be associated with workload pressure, reduced work-life balance, or employee dissatisfaction. However, this analysis identifies an association and does not establish that overtime directly causes employees to leave.
+
+Business Recommendations:
+
+Review overtime patterns across departments and job roles.
+
+Identify teams with consistently high overtime requirements.
+
+Evaluate workload allocation and staffing requirements.
+
+Monitor employee satisfaction and attrition among overtime employees.
+
+4. Employee Satisfaction and Work-Life Balance
+
+Average Job Satisfaction: 2.73
+
+Average Work-Life Balance: 2.76
+
+Business Interpretation:
+
+Job satisfaction and work-life balance are important indicators of employee experience.
+
+The average scores provide a baseline for monitoring employee sentiment. Further analysis across departments, job roles, and attrition groups can help identify areas requiring attention.
+
+Business Recommendations:
+
+Conduct regular employee engagement surveys.
+
+Identify departments with comparatively lower satisfaction scores.
+
+Review workplace policies and workload expectations.
+
+Develop initiatives that support employee well-being and work-life balance.
+
+5. Salary and Compensation Analysis
+
+Average Monthly Income: 6,502.93
+
+Business Interpretation:
+
+Salary analysis helps HR teams understand compensation patterns across departments, job roles, and employee groups.
+
+Average monthly income alone cannot establish whether compensation is competitive or fair. It should be evaluated alongside job level, experience, responsibilities, and employee retention patterns.
+
+Business Recommendations:
+
+Review compensation differences across job roles and departments.
+
+Compare salary levels with relevant market benchmarks.
+
+Evaluate compensation patterns among employees who leave and employees who remain.
+
+Identify roles where compensation may require further investigation.
+
+6. Workforce Demographics
+
+Average Employee Age: 36.92 years
+
+Business Interpretation:
+
+Demographic analysis helps understand the organization's workforce composition.
+
+Age, gender, education, department, and job role can provide useful context when evaluating employee distribution and attrition patterns.
+
+Business Recommendations:
+
+Monitor workforce composition across departments and job roles.
+
+Evaluate career development opportunities across employee groups.
+
+Use demographic analysis responsibly and avoid making employment decisions based on protected characteristics.
+
+7. Overall Business Recommendations
+
+1. Improve Employee Retention
+
+Monitor attrition regularly and identify departments and job roles with higher employee exits.
+
+2. Manage Overtime
+
+Review workload distribution and investigate teams with high overtime participation and attrition.
+
+3. Strengthen Employee Engagement
+
+Use satisfaction surveys and employee feedback to identify workplace improvement opportunities.
+
+4. Review Compensation
+
+Analyze salary patterns across job roles, experience levels, and departments.
+
+5. Support Work-Life Balance
+
+Evaluate workload expectations and introduce practical initiatives that support employee well-being.
+
+6. Establish Regular HR Reporting
+
+Use the Power BI dashboard to monitor workforce indicators and identify changing employee trends.
+
+8. Project Conclusion
+
+This project demonstrates how HR data can be transformed into actionable business intelligence through SQL, Python, Excel, and Power BI.
+
+The analysis identifies employee attrition as an important workforce metric and highlights overtime as an area requiring further investigation.
+
+By combining data preparation, exploratory analysis, SQL querying, DAX measures, and interactive reporting, the project provides a structured approach to understanding workforce trends.
+
+The findings can help HR professionals prioritize retention initiatives, evaluate employee experience, and improve workforce planning.
+
+Important Analytical Limitation
+
+This project uses historical employee data. The findings describe patterns and associations within the available dataset. They do not establish causation or guarantee future employee behavior.
+
+The results should support further HR investigation rather than replace employee feedback or organizational decision-making.
